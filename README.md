@@ -19,8 +19,8 @@
 
 ```js
 const humayun = {
-  name: "Muhammad Humayun Rashid Khan",
-  role: "Frontend Developer",
+  name: "Md Humayun Rashid Khan",
+  role: "Web Developer",
   stack: ["HTML", "CSS", "JavaScript", "React", "Flutter", "Dart", "Node.js", "MongoDB"],
   focus: "Clean, responsive and accessible web interfaces",
   learning: ["TypeScript", "Next.js"],
